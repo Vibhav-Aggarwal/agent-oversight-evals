@@ -1,0 +1,18 @@
+[project]
+name = "agent-oversight-evals"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "Vibhav Aggarwal", email = "vibhav.aggarwal2@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "inspect-ai>=0.3.294",
+]
+
+[project.scripts]
+agent-oversight-evals = "agent_oversight_evals:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
